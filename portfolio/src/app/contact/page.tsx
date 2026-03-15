@@ -12,7 +12,6 @@ export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
-  console.log("formState", formState);
   useEffect(() => {
     if (!submitted) return;
     const t = setTimeout(() => setSubmitted(false), 3000);
